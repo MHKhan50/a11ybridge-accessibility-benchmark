@@ -93,7 +93,7 @@ def _figure(res: dict, out: Path) -> None:
     rows = [r for r in res["table"] if r["kind"] == "button"]
     defects = ["baseline", "generic_name", "icon_no_name", "img_no_alt", "div_not_button", "duplicate_name"]
     fig, axes = plt.subplots(1, 2, figsize=(12, 4.2), sharey=True)
-    colours = ["#1f4e79", "#2b5ce6", "#35c3ff", "#e8833a", "#9aa5b1"]
+    colours = ["#1F4E9C", "#C8102E", "#E3A800", "#5FA65A", "#9aa5b1"]
     for ax, lang, title in zip(axes, ["en", "ru"], ["English instruction", "Roman Urdu instruction"]):
         width = 0.8 / max(1, len(res["models"]))
         for i, m in enumerate(res["models"]):
