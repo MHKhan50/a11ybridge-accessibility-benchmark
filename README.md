@@ -77,6 +77,8 @@ Version 0.2.0 ran a fixed exact role-and-name locator on three page pairs (`a11y
   note      = {Preprint}
 }
 ```
+
+Software (code, notebooks, results): [doi:10.5281/zenodo.24045414](https://doi.org/10.5281/zenodo.24045414).
 Software: [doi:10.5281/zenodo.24045414](https://doi.org/10.5281/zenodo.24045414); see also [`CITATION.cff`](CITATION.cff).
 
 ## Licence
