@@ -36,7 +36,7 @@ Only three defect/task pairs are implemented. Each defect changes a single fixtu
 Version: 0.1.0. The CSV schema is documented in `DATA_DICTIONARY.md`. Any schema or fixture changes should increment the package version and be recorded in a changelog.
 
 ## License and citation
-Software and generated example data are released under the MIT License in this prototype package. No DOI or publication is assigned. Suggested citation: Hussain, M. (2026). *A11yBridge v0.1.0: Synthetic Role-and-Name Browser Task Benchmark* (software prototype). Do not cite this as a peer-reviewed study.
+Software is released under the MIT License; data under CC BY 4.0 (see `DATA_LICENSE.txt`). No DOI or publication is assigned. Suggested citation: Hussain, M. (2026). *A11yBridge v0.1.0: Synthetic Role-and-Name Browser Task Benchmark* (software prototype). Do not cite this as a peer-reviewed study.
 
 ## Contact and maintenance
 Author/maintainer: Muzammal Hussain. Update frequency: no fixed schedule; versioned releases when the protocol or implementation changes.

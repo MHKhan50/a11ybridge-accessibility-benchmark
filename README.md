@@ -82,4 +82,4 @@ Software (code, notebooks, results): [doi:10.5281/zenodo.24045414](https://doi.o
 Software: [doi:10.5281/zenodo.24045414](https://doi.org/10.5281/zenodo.24045414); see also [`CITATION.cff`](CITATION.cff).
 
 ## Licence
-MIT. See `LICENSE`.
+Code: MIT (`LICENSE`). Data (pages and model replies in `agent_study/results/`): CC BY 4.0 (`DATA_LICENSE.txt`).

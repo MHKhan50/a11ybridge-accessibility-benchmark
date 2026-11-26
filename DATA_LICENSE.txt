@@ -1,0 +1,10 @@
+Data in this repository (the generated pages and model replies in agent_study/results/) is licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+You may share and adapt it for any purpose, including commercially, if you give appropriate credit:
+
+  Hussain, M. (2026). Missing Names, Wrong Clicks: Accessibility Defects and Element Choice by Small Local
+  LLM Web Agents. Zenodo. https://doi.org/10.5281/zenodo.24045501
+
+Legal text: https://creativecommons.org/licenses/by/4.0/
+
+Code is under the MIT License in LICENSE.
