@@ -83,3 +83,9 @@ Software: [doi:10.5281/zenodo.24045414](https://doi.org/10.5281/zenodo.24045414)
 
 ## Licence
 Code: MIT (`LICENSE`). Data (pages and model replies in `agent_study/results/`): CC BY 4.0 (`DATA_LICENSE.txt`).
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
