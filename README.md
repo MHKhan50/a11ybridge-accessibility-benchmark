@@ -2,6 +2,7 @@
 
 [![Preprint](https://img.shields.io/badge/preprint-10.5281%2Fzenodo.24045501-blue)](https://doi.org/10.5281/zenodo.24045501)
 [![Software](https://img.shields.io/badge/software-10.5281%2Fzenodo.24045414-blue)](https://doi.org/10.5281/zenodo.24045414)
+[![tests](https://github.com/MHKhan50/a11ybridge-accessibility-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/a11ybridge-accessibility-benchmark/actions/workflows/tests.yml)
 
 **Missing Names, Wrong Clicks: Accessibility Defects and Element Choice by Small Local LLM Web Agents**
 
