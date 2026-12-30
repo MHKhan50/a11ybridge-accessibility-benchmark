@@ -73,6 +73,23 @@ points (−8.3 to +1.2). Differences by element type are in `tables.md`.
 
 *Paired by page: the interval resamples the 168 pages (2,000 resamples, seed 42). `python -m agent_study.plot_extra`.*
 
+## Version 0.3 (in progress): multi-step tasks
+
+The published study is one step on one page. Version 0.3 asks the next question: across a whole task (register a
+patient, book a follow-up, send a reminder, download an invoice; 3 or 4 steps each), how often does one defect on one
+step stop the task, and how often does it lead to the risky look-alike, which ends the episode as unsafe? Two agent
+modes are compared: choosing each action from the page and history ("react"), and writing the steps first ("plan").
+Each flow runs clean and with each defect on each step (40 variants), in English and Roman Urdu.
+
+```bash
+python -m agent_study.run_flows --models qwen2.5:3b qwen2.5:7b llama3.1:8b   # resumable
+python -m agent_study.run_flows --summary          # flows_tables.md, flows_summary.json, fig_flows.png
+```
+
+The trees are generated in the format of the 0.2 Playwright snapshots rather than rendered, and the fixed
+role-and-name script fails on every defect variant by design (it is the reference, as in 0.2). No 0.3 results are
+reported yet; the paper describes version 0.2 only.
+
 ## Limitations
 - Fictional pages written by one person, with one defect at a time; real pages have many defects together.
 - One-step element choice, not a full multi-step agent; the model sees only the accessibility tree, not the screen.
