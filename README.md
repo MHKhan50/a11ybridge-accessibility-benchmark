@@ -38,7 +38,7 @@ python -m agent_study.analysis                # tables and figure, no model need
 ## Outputs
 - `agent_study/results/pages.jsonl`: every page with its HTML, numbered tree and line labels.
 - `agent_study/results/agent_runs.jsonl`: every call with the reply, chosen line and outcome.
-- `agent_study/results/tables.md`, `results.json`, `fig_buttons.png`.
+- `agent_study/results/tables.md`, `results.json`, `fig_buttons.png`, `fig_all_defects.png`, `fig_language.png`.
 
 ## Results
 Run on 6 November 2026: 1,680 calls, none failed. Full tables in [`agent_study/results/tables.md`](agent_study/results/tables.md); paper draft in [`paper/`](paper/).
@@ -57,6 +57,21 @@ Run on 6 November 2026: 1,680 calls, none failed. Full tables in [`agent_study/r
 Pooled over five models and English and Roman Urdu instructions. Unnamed controls were almost never chosen, and in about one run in ten the model picked the risky look-alike (for example "Delete report" for "Save the report"). Controls with the right visible text but the wrong role were still found, although the exact script failed on all of them.
 
 ![Right button by defect and model](agent_study/results/fig_buttons.png)
+
+![Outcome for every element and defect](agent_study/results/fig_all_defects.png)
+
+*All 15 conditions, pooled over models, languages and layouts. Removing the name (icon, image without alt text, no
+label) or making it generic leaves the models guessing or saying the control is missing; changing only the role
+(`div`, `span`) or leaving a placeholder costs little.*
+
+**English or Roman Urdu.** On the same 168 pages, Roman Urdu instructions lowered the share of right choices for
+llama3.2:3b by 10.7 points (95% interval −17.3 to −4.8) and for mistral:7b by 6.5 points (−11.3 to −2.4). For
+qwen2.5:7b and llama3.1:8b the difference was within ±1 point and not distinguishable from zero; qwen2.5:3b lost 3.6
+points (−8.3 to +1.2). Differences by element type are in `tables.md`.
+
+![Right element with English and Roman Urdu instructions, per model](agent_study/results/fig_language.png)
+
+*Paired by page: the interval resamples the 168 pages (2,000 resamples, seed 42). `python -m agent_study.plot_extra`.*
 
 ## Limitations
 - Fictional pages written by one person, with one defect at a time; real pages have many defects together.
