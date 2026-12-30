@@ -99,6 +99,11 @@ reported yet; the paper describes version 0.2 only.
 ## Earlier version
 Version 0.2.0 ran a fixed exact role-and-name locator on three page pairs (`a11ybridge/`, `run_experiment.py`, `results_v0_2_0_final/`). Its 100% vs 0% result follows from the design, because the defect pages rename the control the locator looks for; it is kept as the script reference above.
 
+## Datasets, models and demos
+
+- Dataset (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/a11ybridge-accessibility-defects-and-web-agents>
+- Dataset (Hugging Face): <https://huggingface.co/datasets/MHkhan50/a11ybridge-web-agents>
+
 ## Citation
 ```bibtex
 @misc{hussain2026a11ybridge,
